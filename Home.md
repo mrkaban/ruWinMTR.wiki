@@ -1,3 +1,13 @@
 Спасибо за использование программы ruWinMTR!
 
 Никаких изменений в программе нет, произведен исключительно перевод на русский язык.
+
+Можно обратить внимание на другие страницы:
+https://github.com/mrkaban/ruWinMTR/wiki/Iconizer
+https://github.com/mrkaban/ruWinMTR/wiki/sdi-обновление-драйверов-ос-windows
+https://github.com/mrkaban/ruWinMTR/wiki/USB-Oblivion
+https://github.com/mrkaban/ruWinMTR/wiki/Программа-для-совмещения-сканера-и-принтера
+https://github.com/mrkaban/ruWinMTR/wiki/Программа-составляющая-расписание-уроков-в-школе
+https://github.com/mrkaban/ruWinMTR/wiki/Чат-между-компьютерами-в-сети
+https://github.com/mrkaban/ruWinMTR/wiki/Шифрование-данных-на-жестком-диске
+https://github.com/mrkaban/ruWinMTR/wiki/Эмулятор-образов-iso
