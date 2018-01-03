@@ -12,3 +12,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Чат-между-компьютера�
 https://github.com/mrkaban/ruWinMTR/wiki/Шифрование-данных-на-жестком-диске
 https://github.com/mrkaban/ruWinMTR/wiki/Эмулятор-образов-iso
 https://github.com/mrkaban/ruWinMTR/wiki/NetworkMiner
+https://github.com/mrkaban/ruWinMTR/wiki/Программа-для-шифрования-файлов-и-папок
