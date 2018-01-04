@@ -13,3 +13,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Шифрование-данных-на-
 https://github.com/mrkaban/ruWinMTR/wiki/Эмулятор-образов-iso
 https://github.com/mrkaban/ruWinMTR/wiki/NetworkMiner
 https://github.com/mrkaban/ruWinMTR/wiki/Программа-для-шифрования-файлов-и-папок
+https://github.com/mrkaban/ruWinMTR/wiki/Полностью-бесплатный-пакетный-конвертер-изображений
