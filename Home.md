@@ -16,3 +16,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Программа-для-шифров�
 https://github.com/mrkaban/ruWinMTR/wiki/Полностью-бесплатный-пакетный-конвертер-изображений
 https://github.com/mrkaban/ruWinMTR/wiki/ONLYOFFICE-Desktop-Editors
 https://github.com/mrkaban/ruWinMTR/wiki/Архиватор-для-windows-7
+https://github.com/mrkaban/ruWinMTR/wiki/Quite-Universal-Circuit-Simulator-(QUCS)
