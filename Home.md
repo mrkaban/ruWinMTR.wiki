@@ -20,3 +20,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Quite-Universal-Circuit-Simulator-(QUCS
 https://github.com/mrkaban/ruWinMTR/wiki/Makehuman
 https://github.com/mrkaban/ruWinMTR/wiki/Snappy-Driver
 https://github.com/mrkaban/ruWinMTR/wiki/Word-аналог-LibreOffice
+https://github.com/mrkaban/ruWinMTR/wiki/TigerVNC
