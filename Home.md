@@ -24,3 +24,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/TigerVNC
 https://github.com/mrkaban/ruWinMTR/wiki/Удобный-пдф-принтер-для-Windows
 https://github.com/mrkaban/ruWinMTR/wiki/Caesium-удобная-программа-для-сжатия-фотографий
 https://github.com/mrkaban/ruWinMTR/wiki/Krita-графический-редактор-растровой-графики
+https://github.com/mrkaban/ruWinMTR/wiki/TightVNC
