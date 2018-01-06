@@ -21,3 +21,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Makehuman
 https://github.com/mrkaban/ruWinMTR/wiki/Snappy-Driver
 https://github.com/mrkaban/ruWinMTR/wiki/Word-аналог-LibreOffice
 https://github.com/mrkaban/ruWinMTR/wiki/TigerVNC
+https://github.com/mrkaban/ruWinMTR/wiki/Удобный-пдф-принтер-для-Windows
