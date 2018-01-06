@@ -17,3 +17,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Полностью-бесплатный
 https://github.com/mrkaban/ruWinMTR/wiki/ONLYOFFICE-Desktop-Editors
 https://github.com/mrkaban/ruWinMTR/wiki/Архиватор-для-windows-7
 https://github.com/mrkaban/ruWinMTR/wiki/Quite-Universal-Circuit-Simulator-(QUCS)
+https://github.com/mrkaban/ruWinMTR/wiki/Makehuman
