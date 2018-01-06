@@ -15,3 +15,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/NetworkMiner
 https://github.com/mrkaban/ruWinMTR/wiki/Программа-для-шифрования-файлов-и-папок
 https://github.com/mrkaban/ruWinMTR/wiki/Полностью-бесплатный-пакетный-конвертер-изображений
 https://github.com/mrkaban/ruWinMTR/wiki/ONLYOFFICE-Desktop-Editors
+https://github.com/mrkaban/ruWinMTR/wiki/Архиватор-для-windows-7
