@@ -26,3 +26,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Caesium-удобная-программ
 https://github.com/mrkaban/ruWinMTR/wiki/Krita-графический-редактор-растровой-графики
 https://github.com/mrkaban/ruWinMTR/wiki/TightVNC
 https://github.com/mrkaban/ruWinMTR/wiki/NASP2
+https://github.com/mrkaban/ruWinMTR/wiki/OpenShot-Video-Editor
