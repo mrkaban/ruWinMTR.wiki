@@ -25,3 +25,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Удобный-пдф-принтер-д
 https://github.com/mrkaban/ruWinMTR/wiki/Caesium-удобная-программа-для-сжатия-фотографий
 https://github.com/mrkaban/ruWinMTR/wiki/Krita-графический-редактор-растровой-графики
 https://github.com/mrkaban/ruWinMTR/wiki/TightVNC
+https://github.com/mrkaban/ruWinMTR/wiki/NASP2
