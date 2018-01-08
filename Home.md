@@ -28,3 +28,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/TightVNC
 https://github.com/mrkaban/ruWinMTR/wiki/NASP2
 https://github.com/mrkaban/ruWinMTR/wiki/OpenShot-Video-Editor
 https://github.com/mrkaban/ruWinMTR/wiki/shortcut-видеоредактор
+https://github.com/mrkaban/ruWinMTR/wiki/Менеджер-удаленных-подключений-mRemoteNG
