@@ -29,3 +29,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/NASP2
 https://github.com/mrkaban/ruWinMTR/wiki/OpenShot-Video-Editor
 https://github.com/mrkaban/ruWinMTR/wiki/shortcut-видеоредактор
 https://github.com/mrkaban/ruWinMTR/wiki/Менеджер-удаленных-подключений-mRemoteNG
+https://github.com/mrkaban/ruWinMTR/wiki/Свободное-ПО
