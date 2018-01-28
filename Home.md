@@ -42,3 +42,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/SMART-статус-жесткого-д�
 https://github.com/mrkaban/ruWinMTR/wiki/Простой-менеджер-паролей
 https://github.com/mrkaban/ruWinMTR/wiki/Двухпанельный-файловый-менеджер
 https://github.com/mrkaban/ruWinMTR/wiki/Проверка-скорости-диска
+https://github.com/mrkaban/ruWinMTR/wiki/Запись-дисков-в-Windows
