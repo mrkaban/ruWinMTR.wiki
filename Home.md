@@ -41,3 +41,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Поиск-дубликатов-фай�
 https://github.com/mrkaban/ruWinMTR/wiki/SMART-статус-жесткого-диска
 https://github.com/mrkaban/ruWinMTR/wiki/Простой-менеджер-паролей
 https://github.com/mrkaban/ruWinMTR/wiki/Двухпанельный-файловый-менеджер
+https://github.com/mrkaban/ruWinMTR/wiki/Проверка-скорости-диска
