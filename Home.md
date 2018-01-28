@@ -33,3 +33,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Свободное-ПО
 https://github.com/mrkaban/ruWinMTR/wiki/Cobian-Backup
 https://github.com/mrkaban/ruWinMTR/wiki/xVideoServiceThief
 https://github.com/mrkaban/ruWinMTR/wiki/Программа-для-расписания
+https://github.com/mrkaban/ruWinMTR/wiki/Создание-загрузочного-диска-из-ISO-образа
