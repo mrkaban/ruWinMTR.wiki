@@ -43,3 +43,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Простой-менеджер-пар�
 https://github.com/mrkaban/ruWinMTR/wiki/Двухпанельный-файловый-менеджер
 https://github.com/mrkaban/ruWinMTR/wiki/Проверка-скорости-диска
 https://github.com/mrkaban/ruWinMTR/wiki/Запись-дисков-в-Windows
+https://github.com/mrkaban/ruWinMTR/wiki/Контроль-состояния-здоровья-жесткого-диска
