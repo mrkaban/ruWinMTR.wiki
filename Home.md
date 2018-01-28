@@ -39,3 +39,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/История-буфера-обмен�
 https://github.com/mrkaban/ruWinMTR/wiki/Инкрементное-резервное-копирование
 https://github.com/mrkaban/ruWinMTR/wiki/Поиск-дубликатов-файлов-на-Windows
 https://github.com/mrkaban/ruWinMTR/wiki/SMART-статус-жесткого-диска
+https://github.com/mrkaban/ruWinMTR/wiki/Простой-менеджер-паролей
