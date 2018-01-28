@@ -40,3 +40,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Инкрементное-резервн
 https://github.com/mrkaban/ruWinMTR/wiki/Поиск-дубликатов-файлов-на-Windows
 https://github.com/mrkaban/ruWinMTR/wiki/SMART-статус-жесткого-диска
 https://github.com/mrkaban/ruWinMTR/wiki/Простой-менеджер-паролей
+https://github.com/mrkaban/ruWinMTR/wiki/Двухпанельный-файловый-менеджер
