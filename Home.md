@@ -36,3 +36,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Программа-для-распис�
 https://github.com/mrkaban/ruWinMTR/wiki/Создание-загрузочного-диска-из-ISO-образа
 https://github.com/mrkaban/ruWinMTR/wiki/Менеджер-паролей-для-Windows
 https://github.com/mrkaban/ruWinMTR/wiki/История-буфера-обмена-Windows
+https://github.com/mrkaban/ruWinMTR/wiki/Инкрементное-резервное-копирование
