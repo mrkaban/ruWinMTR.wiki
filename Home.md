@@ -37,3 +37,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Создание-загрузочног
 https://github.com/mrkaban/ruWinMTR/wiki/Менеджер-паролей-для-Windows
 https://github.com/mrkaban/ruWinMTR/wiki/История-буфера-обмена-Windows
 https://github.com/mrkaban/ruWinMTR/wiki/Инкрементное-резервное-копирование
+https://github.com/mrkaban/ruWinMTR/wiki/Поиск-дубликатов-файлов-на-Windows
