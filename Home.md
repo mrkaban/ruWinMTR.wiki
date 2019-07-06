@@ -48,3 +48,4 @@ https://github.com/mrkaban/ruWinMTR/wiki/Просмотр-изображений
 https://github.com/mrkaban/ruWinMTR/wiki/Сканирование-и-распознавание-текста
 https://github.com/mrkaban/ruWinMTR/wiki/Программа-для-резервного-копирования-через-локальную-сеть
 https://github.com/mrkaban/ruWinMTR/wiki/DiskCryptor
+https://github.com/mrkaban/ruWinMTR/wiki/%D0%9F%D0%B5%D1%87%D0%B0%D1%82%D1%8C-%D0%B2-%D1%84%D0%B0%D0%B9%D0%BB
