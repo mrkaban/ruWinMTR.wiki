@@ -1,0 +1,7 @@
+OEM ключ лицензионной windows 10 хранится в реестре по адресу HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion в параметре DigitalProductID, но имеется одна проблема и она состоит в том, что этот oem ключ зашифрован и вот так просто посмотреть его, к сожалению, не получится.
+
+Лично я смотрю ключи любой Windows, начиная с Windows Vista и заканчивая Windows 10 (технология не изменится, поэтому и следующие тоже будут работать) при помощи программы [https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/%D1%83%D1%82%D0%B8%D0%BB%D0%B8%D1%82%D1%8B/%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0/licensechecker-%D0%BB%D0%B5%D0%B3%D0%B0%D0%BB%D1%8C%D0%BD%D0%BE%D1%81%D1%82%D1%8C-%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC.html](LicenseChecker).
+![автоматический поиск в LicenseChecker](https://a.fsdn.com/con/app/proj/licensechecker/screenshots/%D0%A1%D0%BD%D0%B8%D0%BC%D0%BE%D0%BA.jpg/max/max/1)
+При запуске программа покажет список установленных программ, а первой в этом списке будет ваша OEM версия Windows 10. Кликаем по ней два раза левой кнопкой мыши, откроется окно в котором и будет отображен oem ключ лицензионной windows 10. Скопировать его можно при помощи обычной комбинации клавиш CTRL + C.
+
+![OEM ключ операционной системы Windows 10](https://xn--90abhbolvbbfgb9aje4m.xn--p1ai/images/LicenseCheker1.jpg)
